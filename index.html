@@ -3,6 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <title>Localize Test Home</title>
+  <script>
+(function(d){
+  var s = d.createElement('script');
+  s.type = 'text/javascript';
+  s.async = true;
+  s.src = 'https://cdn.localizejs.com/localize.js';
+  s.onload = function(){
+    if(window.Localize){
+      window.Localize.init({
+        projectKey: 'YOUR_PROJECT_KEY'
+      });
+    }
+  };
+  var e = d.getElementsByTagName('script')[0];
+  e.parentNode.insertBefore(s,e);
+})(document);
+</script>
+
 </head>
 <body>
   <h1>Welcome to Localize Test</h1>
